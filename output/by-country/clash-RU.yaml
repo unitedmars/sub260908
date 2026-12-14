@@ -6,21 +6,21 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: ridge79.harborlinepress.org
+  server: 168.113.137.79
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.harborlinepress.org
+  servername: ridge79.nookandladle.xyz
   network: ws
   ws-opts:
     path: /api/ridge/r79-nl
     headers:
-      Host: ridge79.harborlinepress.org
+      Host: ridge79.nookandladle.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 168.113.137.79
+  server: ridge79.nookandladle.xyz
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
@@ -34,6 +34,20 @@ proxies:
       Host: ridge79.nookandladle.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
+  server: 146.185.242.74
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cedar74.tidecanvas.top
+  network: ws
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  type: vless
   server: 168.113.137.79
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
@@ -45,7 +59,21 @@ proxies:
   ws-opts:
     path: /api/ridge/r79-nl
     headers:
-      Host: ridge79.nookandladle.xyz
+      Host: 168.113.137.79
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  type: vless
+  server: 168.113.137.79
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: 168.113.137.79
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +82,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +92,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
