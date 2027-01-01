@@ -59,21 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - xiaohe
-  type: vmess
-  server: 8.213.195.38
-  port: 31674
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /111
-    headers:
-      Host: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +69,6 @@ proxy-groups:
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
   - 🇹🇭 TH 05 - xiaohe
-  - 🇹🇭 TH 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -95,6 +79,5 @@ proxy-groups:
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
   - 🇹🇭 TH 05 - xiaohe
-  - 🇹🇭 TH 06 - xiaohe
 rules:
 - MATCH,PROXIES
